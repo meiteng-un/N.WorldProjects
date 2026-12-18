@@ -2,7 +2,7 @@
 
 目的別に、N.Worldsの設計・実装・検証で参照できる公開URLを整理します。
 
-- Last reviewed: 2026-11-21
+- Last reviewed: 2026-12-19
 - Rule: すべてのURLに、何の参照・参考かを一言添える
 - Scope: 参考・比較用。導入やコード流用は各参照メモとライセンス確認を経て別途判断する
 
@@ -16,7 +16,9 @@
 - [Udon GraphのPlayModeとBuild & Testの違い] [Creator Docs: Udon Graph](https://github.com/vrchat-community/creator-docs/blob/main/Docs/docs/worlds/udon/graph/index.md) — Editor内テストとVRChat実行テストを分ける参考。
 - [新規VRChat Worldの初期構成] [VRChat Community template-world](https://github.com/vrchat-community/template-world) — UdonSharp付きWorldプロジェクトの最小構成を確認する。ライセンスはVRChat SDK利用条件に従う。
 
-## Agent Skills・Unity連携（2026-11-21）
+## Agent Skills・Unity連携
+
+- [地形・環境・演出と制作手順（2026-12-19）](terrain-and-workflows-2026-12-19.md) — Blender用3 Skillsの導入結果、植生・天候・VFX・UIの参照先とX投稿23件の選定理由。
 
 - [Unity公式のUnity開発Skill索引] [Unity-Technologies/unity-agent-plugin](https://github.com/Unity-Technologies/unity-agent-plugin) — Unity開発用の`using-unity` Skillと分野別参照の索引。CodexへSkill本体を導入済み。Unity Editor用プラグイン本体は未導入で、VRChat/Udonの制約は別途確認する。
 - [UdonSharpとWorld SDKのSkill群] [niaka3dayo/agent-skills-vrc-udon](https://github.com/niaka3dayo/agent-skills-vrc-udon) — UdonSharpの制約・同期・World構成の参考。`unity-vrc-udon-sharp`と`unity-vrc-world-sdk-3`をCodexへ導入済み。検証hookは未実行。記載するSDK 3.10.6と現プロジェクトの版差に注意。
